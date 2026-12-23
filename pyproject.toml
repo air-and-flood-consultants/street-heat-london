@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "street-heat-london"
+version = "0.1.0"
+description = "Where London's ground is hottest by day and warmest at night, and which neighbourhoods come first under most weightings"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Air & Flood Consultants" }]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "pyproj>=3.6"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2,<3"]
+build = ["requests>=2.31", "scipy>=1.11", "xgboost>=2.0", "pyogrio", "geopandas", "rasterio", "shapely>=2.1"]
+test = ["pytest", "scipy>=1.11"]
+
+[project.scripts]
+street-heat = "street_heat.cli:main"
+street-heat-mcp = "street_heat.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/street_heat"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/grid.npz" = "street_heat/data/grid.npz"
+"data/planting.npz" = "street_heat/data/planting.npz"
+"data/about.json" = "street_heat/data/about.json"
+"data/postcodes.csv.gz" = "street_heat/data/postcodes.csv.gz"
+"data/priorities.csv.gz" = "street_heat/data/priorities.csv.gz"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,165 @@
+{
+  "scenes": 29,
+  "neighbourhoods": 4994,
+  "maps": {
+    "day_map_and_record_day": {
+      "correlation": 0.94,
+      "hottest_tenth_shared": 0.675
+    },
+    "building_cover_and_record_day": {
+      "correlation": 0.37,
+      "hottest_tenth_shared": 0.309
+    },
+    "lack_of_green_and_record_day": {
+      "correlation": 0.52,
+      "hottest_tenth_shared": 0.238
+    },
+    "early_years_and_2026": {
+      "correlation": 0.89,
+      "hottest_tenth_shared": 0.615
+    },
+    "day_map_and_night_map": {
+      "correlation": 0.2,
+      "hottest_tenth_shared": 0.07
+    },
+    "day_map_at_1km_and_night_map": {
+      "correlation": 0.22,
+      "hottest_tenth_shared": 0.032
+    }
+  },
+  "stations": {
+    "hot_days": 108,
+    "hot_days_at_all_ten": 92,
+    "hot_nights_at_all_ten": 16,
+    "day_surface_with_hot_day_maximum": {
+      "correlation": 0.57,
+      "stations": 6
+    },
+    "day_surface_with_hot_night_minimum": {
+      "correlation": 0.01,
+      "stations": 6
+    },
+    "night_surface_with_hot_night_minimum": {
+      "correlation": 0.89,
+      "stations": 10
+    },
+    "night_surface_with_hot_night_minimum_same_six": {
+      "correlation": 0.88,
+      "stations": 6
+    }
+  },
+  "unseen_boroughs": {
+    "average_of_other_boroughs": {
+      "typical_error": 2.1,
+      "share_explained": -0.02,
+      "worst_borough_error": 2.56,
+      "worst_borough": "Bromley"
+    },
+    "greenness_only": {
+      "typical_error": 1.3,
+      "share_explained": 0.57,
+      "worst_borough_error": 4.82,
+      "worst_borough": "City of London"
+    },
+    "straight_lines": {
+      "typical_error": 0.95,
+      "share_explained": 0.75,
+      "worst_borough_error": 5.42,
+      "worst_borough": "City of London"
+    },
+    "boosted_trees": {
+      "typical_error": 0.85,
+      "share_explained": 0.8,
+      "worst_borough_error": 2.35,
+      "worst_borough": "City of London"
+    }
+  },
+  "cells": 155694,
+  "what_drives_day_heat": {
+    "trees": 0.18,
+    "green": 0.47,
+    "buildings": 0.18,
+    "water": 0.1,
+    "height": 0.07
+  },
+  "straight_line_weights": {
+    "base": 3.87,
+    "trees": -2.38,
+    "green": -2.82,
+    "buildings": 0.19,
+    "water": -5.34,
+    "height": -0.01,
+    "trees_around": -4.86,
+    "green_around": -0.66,
+    "buildings_around": 4.85,
+    "water_around": -10.02
+  },
+  "ten_points_more_tree_cover": {
+    "one_cell_alone": {
+      "boosted_trees": -0.51,
+      "straight_lines": -0.54
+    },
+    "whole_neighbourhood": {
+      "boosted_trees": -1.4,
+      "straight_lines": -1.06
+    }
+  },
+  "leave_out_one_measure": {
+    "day_heat": {
+      "firm": 194,
+      "of_the_original": 42
+    },
+    "warm_nights": {
+      "firm": 165,
+      "of_the_original": 35
+    },
+    "age": {
+      "firm": 94,
+      "of_the_original": 54
+    },
+    "health": {
+      "firm": 46,
+      "of_the_original": 36
+    },
+    "income": {
+      "firm": 40,
+      "of_the_original": 38
+    },
+    "homes": {
+      "firm": 59,
+      "of_the_original": 35
+    }
+  },
+  "firm_if_the_bar_is": {
+    "80%": 120,
+    "90%": 65,
+    "95%": 32
+  },
+  "priority": {
+    "sets_of_weights": 5000,
+    "top_tenth": 499,
+    "firm": 65,
+    "people_there": 120308,
+    "rarely_or_never": 3308,
+    "depends": 1621,
+    "still_firm_if_heat_gets_a_third_to_two_thirds": 64,
+    "still_firm_if_heat_can_get_any_weight": 29,
+    "firm_if_heat_can_get_any_weight": 38,
+    "equal_weights_list_that_drops_out_for_most_weights": 163,
+    "largest_difference_with_other_random_weights": 0.027,
+    "by_borough": {
+      "Newham": 21,
+      "Southwark": 10,
+      "Tower Hamlets": 7,
+      "Hammersmith and Fulham": 6,
+      "Barking and Dagenham": 5,
+      "Redbridge": 4,
+      "Hackney": 3,
+      "Lambeth": 3,
+      "Wandsworth": 2,
+      "Westminster": 2,
+      "Camden": 1,
+      "Islington": 1
+    }
+  }
+}
